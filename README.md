@@ -1,5 +1,4 @@
 
-````markdown
 # Persian Letter Recognition
 
 A machine learning project for recognizing Persian letters from images using a **Scikit-learn Perceptron** classifier.
@@ -17,7 +16,7 @@ Persian-Letter-Recognition/
 ├── train.py
 ├── test.py
 └── .gitignore
-````
+```
 
 ---
 
