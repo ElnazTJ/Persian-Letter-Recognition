@@ -213,5 +213,3 @@ This allows the prediction script to be used without downloading or generating t
 
 The goal of this project is to explore a simple machine learning approach for **Persian letter recognition** using image preprocessing and a Perceptron classifier.
 
-```
-```
